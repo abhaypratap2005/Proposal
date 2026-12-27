@@ -1,0 +1,2 @@
+# Drop an optional royalty-free instrumental MP3/OGG here (e.g. dream-piano.mp3)
+# Then set music.src in src/data/proposalData.js to '/audio/dream-piano.mp3'

@@ -1,0 +1,159 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --abyss: #080c15;
+  --slate-night: #0d1320;
+  --monsoon: #161f31;
+  --tungsten: #d6a972;
+  --moon-silver: #e8ecf4;
+  --jasmine: #f2ede4;
+  --parchment: #e4dac9;
+  --ink: #1e2430;
+  --mist: #8797ac;
+  --dusk-rose: #c6b2c8;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    min-height: 100%;
+    height: 100%;
+    background-color: var(--abyss);
+    color: var(--moon-silver);
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    overflow-x: hidden;
+  }
+
+  body {
+    overscroll-behavior-y: none;
+    background: linear-gradient(180deg, #070b13 0%, #0d1320 55%, #111827 100%);
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible {
+    outline: 1.5px solid rgba(214, 169, 114, 0.85);
+    outline-offset: 4px;
+  }
+}
+
+/* Tactile 35mm cinema grain */
+.cinema-grain {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.88' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.55'/%3E%3C/svg%3E");
+  background-repeat: repeat;
+  background-size: 220px 220px;
+  opacity: 0.048;
+  mix-blend-mode: overlay;
+}
+
+/* Soft photographic vignette around the viewport */
+.cinema-vignette {
+  background: radial-gradient(
+    ellipse 82% 76% at 50% 48%,
+    transparent 38%,
+    rgba(6, 9, 16, 0.48) 76%,
+    rgba(4, 6, 12, 0.82) 100%
+  );
+}
+
+/* Minimal translucent slate panel — restrained, editorial, never glossy */
+.slate-panel {
+  background: rgba(11, 16, 28, 0.64);
+  border: 1px solid rgba(232, 236, 244, 0.12);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+/* Authentic dimly-lit cotton letter paper (warm ivory, never glaring white) */
+.cotton-letter {
+  background:
+    radial-gradient(ellipse 85% 65% at 18% 12%, rgba(255, 249, 236, 0.55) 0%, transparent 62%),
+    radial-gradient(ellipse 75% 70% at 88% 92%, rgba(186, 165, 134, 0.38) 0%, transparent 68%),
+    linear-gradient(168deg, #e9e0d1 0%, #ded3c1 52%, #cfc2ac 100%);
+  color: var(--ink);
+  border: 1px solid rgba(110, 90, 62, 0.25);
+  box-shadow:
+    0 34px 90px rgba(3, 6, 13, 0.78),
+    0 4px 18px rgba(3, 6, 13, 0.45),
+    inset 0 0 65px rgba(139, 110, 74, 0.16);
+}
+
+/* Subtle folded cotton paper chit for Scene 03 */
+.paper-chit {
+  background:
+    linear-gradient(160deg, rgba(235, 226, 211, 0.96) 0%, rgba(214, 202, 182, 0.94) 100%);
+  color: var(--ink);
+  border: 1px solid rgba(112, 92, 66, 0.22);
+  box-shadow:
+    0 18px 46px rgba(4, 7, 14, 0.52),
+    inset 0 1px 0 rgba(255, 252, 245, 0.65);
+}
+
+/* Darkroom matte film print frame */
+.film-print {
+  background: #ece5d8;
+  color: #1f2532;
+  box-shadow:
+    0 24px 58px rgba(3, 6, 14, 0.68),
+    0 2px 8px rgba(3, 6, 14, 0.4);
+}
+
+/* Diagonal moonlight window shaft */
+.moon-shaft {
+  background: linear-gradient(
+    118deg,
+    transparent 0%,
+    rgba(222, 232, 248, 0.085) 38%,
+    rgba(222, 232, 248, 0.03) 65%,
+    transparent 100%
+  );
+  filter: blur(18px);
+}
+
+/* Refined volume range slider for sound drawer */
+input[type='range'].cinema-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 2px;
+  background: rgba(232, 236, 244, 0.2);
+  border-radius: 9999px;
+}
+
+input[type='range'].cinema-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 10px;
+  height: 10px;
+  border-radius: 9999px;
+  background: #d6a972;
+  border: 1px solid #f2ede4;
+  cursor: pointer;
+}
+
+input[type='range'].cinema-slider::-moz-range-thumb {
+  width: 10px;
+  height: 10px;
+  border-radius: 9999px;
+  background: #d6a972;
+  border: 1px solid #f2ede4;
+  cursor: pointer;
+}
+
+/* Hairline horizontal scrollbars on film strip */
+.film-scroll::-webkit-scrollbar {
+  height: 3px;
+}
+.film-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.film-scroll::-webkit-scrollbar-thumb {
+  background: rgba(214, 169, 114, 0.32);
+  border-radius: 9999px;
+}
+
+.text-moon-shadow {
+  text-shadow: 0 2px 32px rgba(4, 7, 14, 0.72), 0 0 42px rgba(232, 236, 244, 0.14);
+}

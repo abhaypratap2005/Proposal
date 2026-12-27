@@ -1,0 +1,2 @@
+# Drop your replaceable memory photographs here (e.g. memory-01.jpg)
+# Then reference them inside src/data/proposalData.js as '/images/memory-01.jpg'
