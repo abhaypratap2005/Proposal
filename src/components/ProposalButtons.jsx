@@ -5,13 +5,13 @@ export default function ProposalButtons({ yesLabel, notYetLabel, onYes, onNotYet
     <motion.div
       initial={{ opacity: 0, y: 12 }}
       animate={{ opacity: 1, y: 0 }}
-      transition={{ duration: 1.0, delay: 1.15, ease: [0.22, 1, 0.36, 1] }}
-      className="flex flex-col items-center justify-center gap-4 sm:flex-row sm:gap-8"
+      transition={{ duration: 0.9, delay: 1.0, ease: [0.22, 1, 0.36, 1] }}
+      className="flex flex-col items-center justify-center gap-3.5 sm:flex-row sm:gap-5"
     >
       <button
         type="button"
         onClick={onYes}
-        className="w-full min-w-[196px] border border-tungsten/65 bg-tungsten/14 px-8 py-3.5 text-[11px] uppercase tracking-[0.28em] text-jasmine transition-all duration-500 hover:border-tungsten hover:bg-tungsten/24 hover:shadow-lamp-warm sm:w-auto"
+        className="w-full min-w-[184px] rounded-full border border-tungsten/70 bg-tungsten/18 px-8 py-3.5 font-sans text-sm tracking-[0.04em] text-jasmine transition-all duration-400 hover:border-tungsten hover:bg-tungsten/30 hover:shadow-lamp-warm sm:w-auto"
       >
         {yesLabel}
       </button>
@@ -19,7 +19,7 @@ export default function ProposalButtons({ yesLabel, notYetLabel, onYes, onNotYet
       <button
         type="button"
         onClick={onNotYet}
-        className="w-full min-w-[172px] border border-moonSilver/18 bg-transparent px-8 py-3.5 text-[11px] uppercase tracking-[0.28em] text-moonSilver/65 transition-all duration-500 hover:border-moonSilver/45 hover:text-moonSilver sm:w-auto"
+        className="w-full min-w-[164px] rounded-full border border-moonSilver/20 bg-transparent px-8 py-3.5 font-sans text-sm tracking-[0.04em] text-moonSilver/72 transition-all duration-400 hover:border-moonSilver/45 hover:text-jasmine sm:w-auto"
       >
         {notYetLabel}
       </button>

@@ -228,8 +228,8 @@ export default function MemoryExplorer({
                 <div className="relative aspect-[4/3] w-full overflow-hidden">
                   <MemoryArtwork memory={memory} />
                 </div>
-                <div className="mt-3 flex items-center justify-between text-[10px] uppercase tracking-[0.22em] text-ink/55">
-                  <span>Frame {memory.frame}</span>
+                <div className="mt-3 flex items-center justify-between text-[11px] text-ink/55">
+                  <span>{memory.frame}</span>
                   <span>{memory.date}</span>
                 </div>
               </div>
@@ -238,8 +238,8 @@ export default function MemoryExplorer({
             {/* Editorial story caption */}
             <div className="flex flex-col justify-between p-6 sm:p-9">
               <div>
-                <p className="text-[10px] uppercase tracking-[0.28em] text-tungsten/85">
-                  Frame {memory.frame} · {memory.date}
+                <p className="text-xs text-tungsten/85">
+                  {memory.frame} · {memory.date}
                 </p>
                 <h3 className="mt-3 font-serif text-3xl font-light text-moonSilver sm:text-4xl">
                   {memory.title}

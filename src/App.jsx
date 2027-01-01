@@ -137,7 +137,7 @@ export default function App() {
       />
       <SceneTransition active={transitioning} />
 
-      {/* Minimal Act Marker (top-left, restrained cinema slate) */}
+      {/* Simple top-left chapter label */}
       <AnimatePresence>
         {scene > 0 && (
           <motion.div
@@ -145,11 +145,11 @@ export default function App() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            transition={{ duration: 0.7 }}
-            className="fixed left-5 top-5 z-40 flex items-center gap-2.5 text-[10px] uppercase tracking-[0.26em] text-moonSilver/72 sm:left-8 sm:top-7"
+            transition={{ duration: 0.6 }}
+            className="fixed left-5 top-5 z-40 flex items-center gap-2 text-xs text-moonSilver/75 sm:left-8 sm:top-7"
           >
             <span className="text-tungsten">{currentChapter.code}</span>
-            <span className="h-px w-4 bg-moonSilver/22" aria-hidden="true" />
+            <span className="text-mist/50">·</span>
             <span className="hidden sm:inline">{currentChapter.name}</span>
           </motion.div>
         )}
@@ -249,12 +249,12 @@ export default function App() {
       <AnimatePresence>
         {scene > 0 && (
           <motion.nav
-            aria-label="Acts"
+            aria-label="Chapters"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.7 }}
-            className="fixed bottom-5 left-1/2 z-40 flex -translate-x-1/2 items-center gap-4 text-[10px] tracking-[0.2em] sm:bottom-7 sm:gap-5"
+            className="fixed bottom-5 left-1/2 z-40 flex -translate-x-1/2 items-center gap-4 text-[11px] tracking-[0.12em] sm:bottom-7 sm:gap-5"
           >
             {chapters.map((chapter) => {
               const isActive = scene === chapter.id;
@@ -263,7 +263,7 @@ export default function App() {
                   key={chapter.id}
                   type="button"
                   onClick={() => goToScene(chapter.id, { fade: true })}
-                  aria-label={`Act ${chapter.code}: ${chapter.name}`}
+                  aria-label={`Chapter ${chapter.code}: ${chapter.name}`}
                   aria-current={isActive ? 'step' : undefined}
                   title={`${chapter.code} · ${chapter.name}`}
                   className={`transition-all duration-300 ${

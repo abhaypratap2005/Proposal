@@ -1,298 +1,292 @@
 /**
  * ──────────────────────────────────────────────────────────────
- *  MONSOON & MOONLIGHT — Personalization Configuration
+ *  DIL KI BAAT — Simple Personalization File
  * ──────────────────────────────────────────────────────────────
- *  Edit this single file to customize every name, photograph,
- *  memory, note, handwritten letter paragraph, proposal line,
- *  ending message, and scene-aware soundtrack cue path.
+ *  You can change every name, photo, note, letter line, and
+ *  meeting plan right here. No need to touch any other file.
  *
- *  Assets:
- *  - Place real photographs in `public/images/` and set `image: '/images/01.jpg'`
- *  - Place original/licensed audio stems in `public/audio/` matching `music.cues`.
- *    See `public/audio/README.md` for the complete musical direction brief
- *    (bansuri, felt piano, soft strings, santoor, and rain ambience).
+ *  Photos: put them in `public/images/` and write `image: '/images/01.jpg'`
+ *  Music:  put your song/instrumental in `public/audio/` and set `src`
+ *          in `music.cues`. See `public/audio/README.md` for details.
  */
 
 export const proposalData = {
   meta: {
-    siteTitle: 'After the Rain — A Private Note',
+    siteTitle: 'Chhoti Si Baat — Just For You',
     chapterLabels: [
-      { id: 0, code: 'I', name: 'The Terrace' },
-      { id: 1, code: 'II', name: 'Evenings' },
-      { id: 2, code: 'III', name: 'Quiet Details' },
-      { id: 3, code: 'IV', name: 'The Letter' },
-      { id: 4, code: 'V', name: 'The Pause' },
-      { id: 5, code: 'VI', name: 'First Light' },
+      { id: 0, code: '01', name: 'Start' },
+      { id: 1, code: '02', name: 'Memories' },
+      { id: 2, code: '03', name: 'Little Things' },
+      { id: 3, code: '04', name: 'A Note' },
+      { id: 4, code: '05', name: 'One Question' },
+      { id: 5, code: '06', name: 'Tomorrow' },
     ],
   },
 
   names: {
-    // Replace with her name (e.g. 'Ananya') — leave empty string for unnamed phrasing
+    // Write her name here (for example: 'Ananya')
     herName: '',
-    // Replace with your name (e.g. 'Abhay')
+    // Write your name here (for example: 'Abhay')
     myName: '',
-    // Short monogram shown in the ending frame
-    monogram: 'A · You',
+    // Short line shown at the end
+    monogram: 'Me & You',
   },
 
   opening: {
-    eyebrow: 'A quiet monsoon night, kept just for you',
-    lineOne: 'When the rain softens and the city grows quiet,',
-    lineTwo: 'some feelings finally find their voice.',
-    ctaLabel: 'Step onto the terrace',
-    audioHint: 'Unlocks subtle sound & rain ambience',
+    eyebrow: 'Bas ek chhoti si baat hai',
+    lineOne: 'Barish ke baad jab sab shaant ho jaata hai,',
+    lineTwo: 'tab kuch baatein bina soche dil se nikal aati hain.',
+    englishHint: 'When the evening finally slows down, some feelings are easy to say.',
+    ctaLabel: 'Chalo, dekhte hain',
+    audioHint: 'Soft rain & music will start gently when you click',
   },
 
   memories: {
-    eyebrow: 'Act II — Contact Sheet of Evenings',
-    title: 'Moments I still return to',
+    eyebrow: '02 · Kuch Yaadein',
+    title: 'Moments that stayed with me',
     subtitle:
-      'Replace these frames and captions in proposalData.js with your own photographs and real moments. Open any print to linger on it.',
-    nextLabel: 'Fold into the quiet details',
+      'Replace these photos and lines with your real memories inside proposalData.js. Tap any photo to read it.',
+    nextLabel: 'Next — the little things',
     items: [
       {
         id: 'memory-01',
         frame: '01',
-        date: 'Date Placeholder',
-        title: 'Where We First Spoke',
-        location: 'Place Placeholder',
+        date: 'Date here',
+        title: 'The First Time We Talked',
+        location: 'Place here',
         caption:
-          'Add the memory of your very first real conversation — the sound around you, what made you look twice, or the small detail that stayed.',
+          'Write about the first time you properly spoke — the small thing that made you remember her even after going home.',
         image: null, // e.g. '/images/memory-01.jpg'
         mood: 'rainWindow',
-        tilt: -2.1,
+        tilt: -1.6,
       },
       {
         id: 'memory-02',
         frame: '02',
-        date: 'Date Placeholder',
-        title: 'Late Evening Light',
-        location: 'Place Placeholder',
+        date: 'Date here',
+        title: 'One Evening We Forgot Time',
+        location: 'Place here',
         caption:
-          'Write about an evening that stretched quietly past the hour — an unhurried walk, tea turning cool, or words that felt easy.',
+          'Add a memory where talking just felt easy — maybe chai, a walk, or sitting somewhere without looking at the phone.',
         image: null, // e.g. '/images/memory-02.jpg'
         mood: 'cityDusk',
-        tilt: 1.6,
+        tilt: 1.4,
       },
       {
         id: 'memory-03',
         frame: '03',
-        date: 'Date Placeholder',
-        title: 'An Ordinary Afternoon',
-        location: 'Place Placeholder',
+        date: 'Date here',
+        title: 'A Simple, Good Day',
+        location: 'Place here',
         caption:
-          'Choose a memory nobody else would have photographed — the small ordinary pause that quietly meant everything to you.',
+          'Put one ordinary day here that nobody else noticed — but it quietly became your favorite.',
         image: null, // e.g. '/images/memory-03.jpg'
         mood: 'jasmineMist',
-        tilt: -1.4,
+        tilt: -1.2,
       },
       {
         id: 'memory-04',
         frame: '04',
-        date: 'Date Placeholder',
-        title: 'After the Shower',
-        location: 'Place Placeholder',
+        date: 'Date here',
+        title: 'That Calm Feeling',
+        location: 'Place here',
         caption:
-          'Describe the moment you caught yourself smiling without realizing it — when her presence simply felt like calm.',
+          'Write about the moment you realized being around her just feels like sukoon — peaceful and simple.',
         image: null, // e.g. '/images/memory-04.jpg'
         mood: 'moonTerrace',
-        tilt: 2.2,
+        tilt: 1.8,
       },
       {
         id: 'memory-05',
         frame: '05',
-        date: 'Date Placeholder',
-        title: 'Just Before Tonight',
-        location: 'Place Placeholder',
+        date: 'Date here',
+        title: 'Right Before Today',
+        location: 'Place here',
         caption:
-          'Capture where this story rests right now — gratitude for what has been, and quiet hope for everything still unwritten.',
+          'Write what you feel today — grateful for the time so far, and hopeful for what comes next.',
         image: null, // e.g. '/images/memory-05.jpg'
         mood: 'warmLamp',
-        tilt: -1.1,
+        tilt: -0.9,
       },
     ],
   },
 
   littleThings: {
-    eyebrow: 'Act III — Quiet Details',
-    title: 'Things I never said out loud',
+    eyebrow: '03 · Chhoti Chhoti Baatein',
+    title: 'Small things I never said',
     subtitle:
-      'Tap each glowing lantern-point on the line below, or unfold the three paper chits tucked underneath.',
-    nextLabel: 'Read the letter by the window',
+      'Tap the small glowing lights below, or open the three folded chits kept underneath.',
+    nextLabel: 'Read my letter',
     lanternNotes: [
       {
         id: 'note-01',
-        index: '01',
-        label: 'A quiet habit',
-        note: 'Replace this with one small habit or expression of hers that immediately slows your day down.',
+        index: '1',
+        label: 'Your way',
+        note: 'Write one tiny habit of hers that always makes your mood lighter without her even trying.',
       },
       {
         id: 'note-02',
-        index: '02',
-        label: 'Something left unsaid',
-        note: 'Write about a tiny glance, phrase, or joke that belongs strictly to the two of you.',
+        index: '2',
+        label: 'Only we know',
+        note: 'Add a small joke, word, or look that makes both of you smile immediately.',
       },
       {
         id: 'note-03',
-        index: '03',
+        index: '3',
         label: 'What I noticed',
-        note: 'Capture one effortless kindness she does without ever noticing how deeply it stays with you.',
+        note: 'Mention one kind thing she does quietly that you really respect.',
       },
       {
         id: 'note-04',
-        index: '04',
-        label: 'A familiar sound',
-        note: 'Add a song, rain sound, or late-night memory that immediately brings her to mind.',
+        index: '4',
+        label: 'Reminds me of you',
+        note: 'Add a song, evening rain, or small place that always brings her to mind.',
       },
       {
         id: 'note-05',
-        index: '05',
-        label: 'What I picture ahead',
-        note: 'Share one simple future evening you look forward to — nothing loud, just quiet warmth.',
+        index: '5',
+        label: 'What I look forward to',
+        note: 'Write one simple plan you dream about — nothing big, just spending calm time together.',
       },
     ],
     chits: [
       {
         id: 'chit-01',
-        number: 'i.',
-        title: 'When you arrive',
+        number: '1',
+        title: 'When you smile',
         message:
-          'Note placeholder — write the honest feeling that settles in the moment you know you are going to see her.',
+          'Write one simple line here about what happens to your day when she smiles.',
       },
       {
         id: 'chit-02',
-        number: 'ii.',
-        title: 'A truth I kept folded',
+        number: '2',
+        title: 'Something I kept quiet',
         message:
-          'Note placeholder — confess the moment you realized this mattered much more than a passing crush.',
+          'Write a sweet moment you noticed earlier than she ever guessed.',
       },
       {
         id: 'chit-03',
-        number: 'iii.',
-        title: 'What I respect most',
+        number: '3',
+        title: 'What I like most',
         message:
-          'Note placeholder — name the quiet strength or warmth in her character you admire most deeply.',
+          'Write the one quality in her heart that makes her genuinely special to you.',
       },
     ],
   },
 
   letter: {
-    eyebrow: 'Act IV — Moonlight on Paper',
-    title: 'A letter written slowly',
-    subtitle:
-      'Take your time. Pause the ink whenever you like, or unfold the whole sheet at once.',
-    dateLabel: 'Late monsoon evening',
-    salutation: 'My dearest,',
+    eyebrow: '04 · Dil Ki Baat',
+    title: 'A simple note for you',
+    subtitle: 'Read it slowly. You can pause anytime, or open the whole page.',
+    dateLabel: 'Written one quiet evening',
+    salutation: 'Hey,',
     paragraphs: [
-      'I started writing this on ordinary days, usually when the rain tapped gently against the window and the house had finally gone still. Every short message I drafted felt rushed — far too small for something I wanted to mean properly.',
-      'Somehow, you became the quiet thought I returned to at the end of a long day. Not loudly, not all at once, the way films pretend — just steadily, like light warming a room before you realize the lamp is on.',
-      'Replace these lines with your own honest words: the moments you genuinely treasure, what she has brought into your life, and why you wanted to ask her with patience instead of haste.',
-      'Tonight felt like the right silence to finally hand this page over — folded simply, with nothing borrowed, just the truth.',
+      'I tried typing this as a normal message so many times, and deleted it every time. A quick text felt too plain for something I actually mean.',
+      'Somewhere between normal days and small talks, you became the person I wanted to tell everything to first. Even boring days feel lighter when you are around. There is a simple sukoon in knowing you are there.',
+      'You can replace these lines with your own real words — whatever is honestly in your heart, without trying to sound fancy or poetic.',
+      'So I made this quiet little page instead of rushing it in a chat — just to ask you one simple thing properly.',
     ],
-    closing: 'Always warmly,',
+    closing: 'Always yours,',
     signature: 'Your Name',
-    nextLabel: 'Step into the silence',
+    nextLabel: 'One last thing',
   },
 
   proposal: {
-    eyebrow: 'Act V — The Pause',
-    stillnessLine: 'Listen — even the rain paused.',
-    stillnessSub: 'Take one quiet breath.',
-    leadLineOne: 'I have no grand speech for tonight.',
-    leadLineTwo: 'Only one honest question I wanted to leave with you.',
+    eyebrow: '05 · One Simple Question',
+    stillnessLine: 'Bas ek minute ruk jaao…',
+    stillnessSub: 'Even the rain got quiet for this.',
+    leadLineOne: 'I do not know how to make big filmy speeches.',
+    leadLineTwo: 'Bas itna pata hai — with you, everything feels right.',
     question: 'Will you be mine?',
-    yesLabel: 'Yes, always',
+    yesLabel: 'Yes, I will',
     notYetLabel: 'Not yet',
     yesResponse: {
-      eyebrow: 'The clouds just parted',
+      eyebrow: 'Dil khush ho gaya',
       title: 'I knew you love me',
       message:
-        'Thank you for turning an ordinary quiet night into something I will remember for the rest of my life.',
-      // Preserved verbatim from the original site (secondpage.html)
+        'Thank you for saying yes. You just made this very simple evening my favorite memory.',
+      // Preserved from your original website (secondpage.html)
       meetingNote: 'Meet me at the cafeteria at 6:00 pm tomorrow.',
-      continueLabel: 'Stay for first light',
+      continueLabel: 'See the last note',
     },
     notYetResponse: {
-      eyebrow: 'Always gently',
+      eyebrow: 'Bilkul koi jaldi nahi',
       title: 'Take all the time you need',
       message:
-        'Nothing worth asking deserves to be rushed. Take your space, listen to the rain, and know there is only warmth here — never pressure.',
-      stayLabel: 'Revisit the evenings',
-      letterLabel: 'Read the letter again',
+        'Really, no pressure at all. Good things never need to be rushed. Stay as long as you want — I just wanted to be honest with you.',
+      stayLabel: 'Look at the photos',
+      letterLabel: 'Read the note again',
       reconsiderLabel: 'Ask me again',
-      endingLabel: 'Close for tonight',
+      endingLabel: 'Close for now',
     },
   },
 
   ending: {
     yes: {
-      eyebrow: 'Act VI — First Light',
-      title: 'The morning is going to feel different',
+      eyebrow: '06 · Kal Milte Hain',
+      title: 'See you tomorrow evening',
       message:
-        'Here is to rain-washed evenings, unhurried conversations, and every quiet chapter waiting just past tonight.',
-      // Preserved verbatim from the original site (secondpage.html)
+        'Nothing grand, nothing complicated — just two cups of warmth, easy laughs, and a really good beginning.',
+      // Preserved from your original website (secondpage.html)
       meetingNote: 'Cafeteria · Tomorrow at 6:00 PM',
-      closingLine: 'Kept softly for you — after the rain.',
+      closingLine: 'Made with a lot of warmth, just for you.',
     },
     notYet: {
-      eyebrow: 'Act VI — Until the Next Evening',
-      title: 'Thank you for walking through this quietly',
+      eyebrow: '06 · Jab Bhi Mann Ho',
+      title: 'Thank you for reading all of this',
       message:
-        'Whenever the time feels right — or if you simply want to read these pages again — this little room will remain open, unhurried and warm.',
-      meetingNote: 'No haste, only honesty.',
-      closingLine: 'Wishing you gentle rain and restful light.',
+        'Whenever you feel ready — tomorrow, later, or whenever it feels right — this little page will still be here, warm and waiting.',
+      meetingNote: 'No rush. Always respect.',
+      closingLine: 'Take care, and keep smiling.',
     },
-    replayLabel: 'Replay from the beginning',
+    replayLabel: 'Start from the beginning',
   },
 
   /**
-   * Scene-aware soundtrack configuration.
-   * Drop your own original or properly licensed instrumental MP3/OGG stems
-   * inside `public/audio/`. See `public/audio/README.md` for musical briefs.
-   *
-   * Leaving `src: null` activates a restrained procedural ambient preview
-   * (soft monsoon rain + warm tanpura-inspired fifth drone) — it does NOT
-   * pretend to replace real bansuri, piano, santoor, or orchestral recordings.
+   * Scene-aware music setup.
+   * Drop your own instrumental MP3/OGG files inside `public/audio/`.
+   * See `public/audio/README.md` for suggestions (soft bansuri, felt piano,
+   * gentle strings, light santoor, evening rain).
    */
   music: {
     defaultVolume: 0.45,
-    defaultRainVolume: 0.38,
-    rainSrc: null, // e.g. '/audio/rain-ambience.mp3'
+    defaultRainVolume: 0.36,
+    rainSrc: null,
     cues: {
       opening: {
-        title: 'Terrace After Dusk',
-        instruments: 'Distant felt piano · Soft drone',
-        src: null, // e.g. '/audio/01-opening.mp3'
+        title: 'Shaam & Barish',
+        instruments: 'Soft piano · Evening rain',
+        src: null,
       },
       memories: {
-        title: 'Frames of Evening',
-        instruments: 'Felt piano · Gentle santoor flecks',
-        src: null, // e.g. '/audio/02-memories.mp3'
+        title: 'Purani Yaadein',
+        instruments: 'Warm piano · Light santoor',
+        src: null,
       },
       littleThings: {
-        title: 'Jasmine & Unsaid Words',
-        instruments: 'Airy bansuri · Chamber strings',
-        src: null, // e.g. '/audio/03-little-things.mp3'
+        title: 'Chhoti Baatein',
+        instruments: 'Gentle bansuri · Soft strings',
+        src: null,
       },
       letter: {
-        title: 'Moonlight on Paper',
-        instruments: 'Close-mic solo felt piano',
-        src: null, // e.g. '/audio/04-letter.mp3'
+        title: 'Dil Ki Baat',
+        instruments: 'Quiet solo piano',
+        src: null,
       },
       proposal: {
-        title: 'The Quiet Before',
-        instruments: 'Suspended strings · Breath of bansuri',
-        src: null, // e.g. '/audio/05-proposal.mp3'
+        title: 'Bas Ek Pal',
+        instruments: 'Soft held strings · Quiet breath',
+        src: null,
       },
       yes: {
-        title: 'First Light Together',
-        instruments: 'Warm bansuri · Strings · Soft santoor',
-        src: null, // e.g. '/audio/06-resolution-yes.mp3'
+        title: 'Kal Milte Hain',
+        instruments: 'Warm bansuri · Strings · Santoor',
+        src: null,
       },
       notYet: {
-        title: 'Patience in the Rain',
-        instruments: 'Solo felt piano resolution',
-        src: null, // e.g. '/audio/06-resolution-calm.mp3'
+        title: 'Sukoon',
+        instruments: 'Gentle calm piano',
+        src: null,
       },
     },
   },

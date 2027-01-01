@@ -29,8 +29,8 @@ export default function MusicPlayer({
           ) : (
             <VolumeX className="h-3.5 w-3.5 text-mist" />
           )}
-          <span className="hidden text-[10px] uppercase tracking-[0.22em] sm:inline">
-            {isPlaying ? cueMeta?.title || 'Sound On' : 'Muted'}
+          <span className="hidden text-[11px] tracking-[0.06em] sm:inline">
+            {isPlaying ? cueMeta?.title || 'Sound On' : 'Sound Off'}
           </span>
         </button>
 
@@ -56,8 +56,8 @@ export default function MusicPlayer({
             transition={{ duration: 0.25, ease: [0.22, 1, 0.36, 1] }}
             className="slate-panel mt-2.5 w-64 rounded-2xl p-4 text-left"
           >
-            <p className="text-[10px] uppercase tracking-[0.24em] text-tungsten/90">
-              {cueMeta?.title || 'Ambient Score'}
+            <p className="font-serif text-base text-tungsten/95">
+              {cueMeta?.title || 'Soft Music'}
             </p>
             <p className="mt-1 text-[11px] leading-snug text-mist">
               {cueMeta?.instruments}
@@ -65,8 +65,8 @@ export default function MusicPlayer({
 
             <div className="mt-4 space-y-3.5">
               <label className="block">
-                <div className="mb-1.5 flex items-center justify-between text-[10px] uppercase tracking-[0.18em] text-moonSilver/75">
-                  <span>Score</span>
+                <div className="mb-1.5 flex items-center justify-between text-[11px] text-moonSilver/78">
+                  <span>Music</span>
                   <span>{Math.round(scoreVolume * 100)}%</span>
                 </div>
                 <input
@@ -81,10 +81,10 @@ export default function MusicPlayer({
               </label>
 
               <label className="block">
-                <div className="mb-1.5 flex items-center justify-between text-[10px] uppercase tracking-[0.18em] text-moonSilver/75">
+                <div className="mb-1.5 flex items-center justify-between text-[11px] text-moonSilver/78">
                   <span className="flex items-center gap-1.5">
                     <CloudRain className="h-3 w-3 text-mist" />
-                    Monsoon Rain
+                    Rain
                   </span>
                   <span>{Math.round(rainVolume * 100)}%</span>
                 </div>

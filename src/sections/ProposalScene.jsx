@@ -75,10 +75,10 @@ export default function ProposalScene({
               transition={{ duration: 1.1 }}
               className="flex flex-col items-center gap-3 focus-visible:outline-offset-8"
             >
-              <p className="font-serif text-3xl font-light italic text-jasmine/90 sm:text-5xl">
+              <p className="font-serif text-3xl font-light italic text-jasmine/92 sm:text-5xl">
                 {data.stillnessLine}
               </p>
-              <span className="mt-2 text-[10px] uppercase tracking-[0.3em] text-mist/75">
+              <span className="mt-2 text-xs text-mist/80">
                 {data.stillnessSub}
               </span>
             </motion.button>
@@ -94,7 +94,7 @@ export default function ProposalScene({
               transition={{ duration: 0.9 }}
               className="flex flex-col items-center"
             >
-              <p className="text-[10px] uppercase tracking-[0.34em] text-tungsten/85">
+              <p className="font-handwriting text-2xl text-tungsten/90">
                 {data.eyebrow}
               </p>
               <motion.div
@@ -120,7 +120,7 @@ export default function ProposalScene({
                 initial={{ opacity: 0, y: 10 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.95, delay: 0.1 }}
-                className="mb-8 text-[10px] uppercase tracking-[0.34em] text-tungsten/85"
+                className="mb-6 font-handwriting text-2xl text-tungsten/90"
               >
                 {data.eyebrow}
               </motion.p>
@@ -177,18 +177,18 @@ export default function ProposalScene({
               transition={{ duration: 1.05, ease: [0.22, 1, 0.36, 1] }}
               className="flex flex-col items-center"
             >
-              <p className="text-[10px] uppercase tracking-[0.34em] text-tungsten/90">
+              <p className="font-handwriting text-2xl text-tungsten/95">
                 {data.yesResponse.eyebrow}
               </p>
-              <h2 className="text-moon-shadow mt-4 font-serif text-5xl font-light text-jasmine sm:text-6xl">
+              <h2 className="text-moon-shadow mt-2 font-serif text-5xl font-light text-jasmine sm:text-6xl">
                 {data.yesResponse.title}
               </h2>
-              <p className="mt-5 max-w-lg font-serif text-xl font-light leading-relaxed text-moonSilver/88 sm:text-2xl">
+              <p className="mt-5 max-w-lg font-serif text-xl font-light leading-relaxed text-moonSilver/90 sm:text-2xl">
                 {data.yesResponse.message}
               </p>
 
               {data.yesResponse.meetingNote && (
-                <p className="mt-8 border-y border-tungsten/35 px-6 py-3 font-serif text-lg italic tracking-wide text-tungsten sm:text-xl">
+                <p className="mt-8 rounded-full border border-tungsten/40 bg-tungsten/10 px-6 py-2.5 font-serif text-lg italic text-tungsten sm:text-xl">
                   {data.yesResponse.meetingNote}
                 </p>
               )}
@@ -196,7 +196,7 @@ export default function ProposalScene({
               <button
                 type="button"
                 onClick={onContinueToEnding}
-                className="group mt-10 inline-flex items-center gap-2.5 border-b border-tungsten/60 pb-1.5 text-[11px] uppercase tracking-[0.28em] text-jasmine transition-colors hover:border-jasmine hover:text-tungsten"
+                className="group mt-10 inline-flex items-center gap-2 rounded-full border border-tungsten/55 px-7 py-2.5 text-xs tracking-[0.04em] text-jasmine transition-colors hover:border-tungsten hover:bg-tungsten/15"
               >
                 <span>{data.yesResponse.continueLabel}</span>
                 <ArrowRight className="h-3.5 w-3.5 text-tungsten transition-transform group-hover:translate-x-1" />
@@ -213,36 +213,36 @@ export default function ProposalScene({
               transition={{ duration: 0.9, ease: [0.22, 1, 0.36, 1] }}
               className="flex flex-col items-center"
             >
-              <p className="text-[10px] uppercase tracking-[0.32em] text-duskRose/90">
+              <p className="font-handwriting text-2xl text-duskRose/95">
                 {data.notYetResponse.eyebrow}
               </p>
-              <h2 className="mt-3 font-serif text-4xl font-light text-jasmine sm:text-5xl">
+              <h2 className="mt-2 font-serif text-4xl font-light text-jasmine sm:text-5xl">
                 {data.notYetResponse.title}
               </h2>
-              <p className="mt-4 max-w-lg font-serif text-xl font-light leading-relaxed text-moonSilver/80 sm:text-2xl">
+              <p className="mt-4 max-w-lg font-serif text-xl font-light leading-relaxed text-moonSilver/82 sm:text-2xl">
                 {data.notYetResponse.message}
               </p>
 
-              <div className="mt-10 flex flex-col items-center gap-4 sm:flex-row sm:flex-wrap sm:justify-center sm:gap-6">
+              <div className="mt-10 flex flex-col items-center gap-3.5 sm:flex-row sm:flex-wrap sm:justify-center sm:gap-4">
                 <button
                   type="button"
                   onClick={onResetAnswer}
-                  className="inline-flex items-center gap-2 border border-tungsten/50 px-6 py-2.5 text-[10px] uppercase tracking-[0.24em] text-jasmine transition-colors hover:border-tungsten"
+                  className="inline-flex items-center gap-2 rounded-full border border-tungsten/55 bg-tungsten/12 px-6 py-2.5 text-xs text-jasmine transition-colors hover:border-tungsten"
                 >
-                  <RotateCcw className="h-3 w-3 text-tungsten" />
+                  <RotateCcw className="h-3.5 w-3.5 text-tungsten" />
                   {data.notYetResponse.reconsiderLabel}
                 </button>
                 <button
                   type="button"
                   onClick={onRevisitLetter}
-                  className="border-b border-moonSilver/25 pb-1 text-[10px] uppercase tracking-[0.24em] text-moonSilver/80 transition-colors hover:border-moonSilver hover:text-jasmine"
+                  className="rounded-full border border-moonSilver/22 px-6 py-2.5 text-xs text-moonSilver/82 transition-colors hover:border-moonSilver/50 hover:text-jasmine"
                 >
                   {data.notYetResponse.letterLabel}
                 </button>
                 <button
                   type="button"
                   onClick={onRevisitMemories}
-                  className="border-b border-moonSilver/25 pb-1 text-[10px] uppercase tracking-[0.24em] text-moonSilver/70 transition-colors hover:border-moonSilver hover:text-jasmine"
+                  className="rounded-full border border-moonSilver/18 px-6 py-2.5 text-xs text-moonSilver/72 transition-colors hover:border-moonSilver/45 hover:text-jasmine"
                 >
                   {data.notYetResponse.stayLabel}
                 </button>
@@ -251,7 +251,7 @@ export default function ProposalScene({
               <button
                 type="button"
                 onClick={onContinueToEnding}
-                className="mt-7 text-[10px] uppercase tracking-[0.26em] text-mist transition-colors hover:text-jasmine"
+                className="mt-7 text-xs text-mist transition-colors hover:text-jasmine"
               >
                 {data.notYetResponse.endingLabel}
               </button>

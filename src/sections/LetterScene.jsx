@@ -26,10 +26,10 @@ export default function LetterScene({
         transition={{ duration: 0.95, ease: [0.22, 1, 0.36, 1] }}
         className="mx-auto mb-8 max-w-xl text-center sm:mb-10"
       >
-        <p className="text-[10px] uppercase tracking-[0.32em] text-tungsten/85">
+        <p className="font-handwriting text-xl text-tungsten/90 sm:text-2xl">
           {data.eyebrow}
         </p>
-        <h2 className="mt-2.5 font-serif text-4xl font-light text-jasmine sm:text-5xl">
+        <h2 className="mt-1 font-serif text-4xl font-light text-jasmine sm:text-5xl">
           {data.title}
         </h2>
         <p className="mt-2 text-xs text-mist sm:text-[13px]">{data.subtitle}</p>
@@ -61,7 +61,7 @@ export default function LetterScene({
         <button
           type="button"
           onClick={onNext}
-          className="group inline-flex items-center gap-2.5 border-b border-tungsten/60 pb-1.5 text-[11px] uppercase tracking-[0.28em] text-jasmine transition-colors duration-300 hover:border-jasmine hover:text-tungsten"
+          className="group inline-flex items-center gap-2 rounded-full border border-tungsten/55 bg-tungsten/12 px-7 py-2.5 text-xs tracking-[0.04em] text-jasmine transition-colors duration-300 hover:border-tungsten hover:bg-tungsten/22"
         >
           <span>{data.nextLabel}</span>
           <ArrowRight className="h-3.5 w-3.5 text-tungsten transition-transform duration-300 group-hover:translate-x-1" />

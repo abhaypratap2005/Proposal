@@ -90,7 +90,7 @@ export default function LetterReveal({
             <button
               type="button"
               onClick={() => setIsPaused((p) => !p)}
-              className="flex items-center gap-1.5 text-[10px] uppercase tracking-[0.2em] text-[#4b4238]/75 transition-colors hover:text-[#1e2430]"
+              className="flex items-center gap-1.5 text-xs text-[#4b4238]/75 transition-colors hover:text-[#1e2430]"
             >
               {isPaused ? <Play className="h-3 w-3" /> : <Pause className="h-3 w-3" />}
               {isPaused ? 'Resume' : 'Pause'}
@@ -98,9 +98,9 @@ export default function LetterReveal({
             <button
               type="button"
               onClick={handleRevealAll}
-              className="text-[10px] uppercase tracking-[0.2em] text-[#785934] underline underline-offset-4 transition-colors hover:text-[#1e2430]"
+              className="text-xs text-[#785934] underline underline-offset-4 transition-colors hover:text-[#1e2430]"
             >
-              Unfold all
+              Read all
             </button>
           </div>
         )}

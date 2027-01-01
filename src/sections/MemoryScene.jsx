@@ -31,14 +31,14 @@ export default function MemoryScene({
       <motion.div
         initial={{ opacity: 0, y: 14 }}
         animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.95, ease: [0.22, 1, 0.36, 1] }}
-        className="mx-auto flex w-full max-w-6xl flex-col gap-3 md:flex-row md:items-end md:justify-between"
+        transition={{ duration: 0.9, ease: [0.22, 1, 0.36, 1] }}
+        className="mx-auto flex w-full max-w-6xl flex-col gap-2 md:flex-row md:items-end md:justify-between"
       >
         <div>
-          <p className="text-[10px] uppercase tracking-[0.32em] text-tungsten/85">
+          <p className="font-handwriting text-xl text-tungsten/90 sm:text-2xl">
             {data.eyebrow}
           </p>
-          <h2 className="mt-2 font-serif text-4xl font-light text-jasmine sm:text-5xl">
+          <h2 className="mt-1 font-serif text-4xl font-light text-jasmine sm:text-5xl">
             {data.title}
           </h2>
         </div>
@@ -84,8 +84,8 @@ export default function MemoryScene({
                 </div>
 
                 <div className="mt-3.5 px-0.5">
-                  <div className="flex items-center justify-between text-[9px] uppercase tracking-[0.22em] text-ink/50">
-                    <span>Frame {memory.frame}</span>
+                  <div className="flex items-center justify-between text-[10px] tracking-[0.06em] text-ink/50">
+                    <span>{memory.frame}</span>
                     <span>{memory.date}</span>
                   </div>
                   <h3 className="mt-1 font-serif text-xl font-normal leading-snug text-ink">
@@ -101,14 +101,14 @@ export default function MemoryScene({
 
       {/* Footer progression */}
       <div className="mx-auto flex w-full max-w-6xl items-center justify-between border-t border-moonSilver/10 pt-5">
-        <span className="text-[10px] uppercase tracking-[0.24em] text-mist/75">
-          {visitedIds.length} of {items.length} frames opened
+        <span className="text-xs text-mist/75">
+          {visitedIds.length} of {items.length} opened
         </span>
 
         <button
           type="button"
           onClick={onNext}
-          className="group inline-flex items-center gap-2.5 border-b border-tungsten/55 pb-1.5 text-[11px] uppercase tracking-[0.26em] text-jasmine transition-colors duration-300 hover:border-jasmine hover:text-tungsten"
+          className="group inline-flex items-center gap-2 rounded-full border border-tungsten/50 px-6 py-2.5 text-xs tracking-[0.04em] text-jasmine transition-colors duration-300 hover:border-tungsten hover:bg-tungsten/15"
         >
           <span>{data.nextLabel}</span>
           <ArrowRight className="h-3.5 w-3.5 text-tungsten transition-transform duration-300 group-hover:translate-x-1" />
